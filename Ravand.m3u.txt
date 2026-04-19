@@ -1,46 +1,21 @@
 #EXTM3U
-
-# --- کەناڵێن کوردی ---
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/rudawhd.png" group-title="Kurdish",Rudaw TV
-https://svs.itworkscdn.net/rudawlive/rudawlive.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/kurdistan24.png" group-title="Kurdish",Kurdistan 24
-https://d1x82nydcxndze.cloudfront.net/live/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/kurdsat.png" group-title="Kurdish",Kurdsat Tv
-https://kurdsat.akamaized.net/hls/kurdsat.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/22-04-2019-c52af58b-avatv.png" group-title="Kurdish",Ava Media TV
-https://familyhls.avatv.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/waartv.png" group-title="Kurdish",Waar TV
-https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/trtkurdi.png" group-title="Kurdish",TRT Kurdi
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/04-04-2020-2f61aa2b-afarin-tv-hd-kurdtvs.png" group-title="Kurdish",Afarin HD (Zarok)
-https://65f16f0fdfc51.streamlock.net:443/afarinTV/livestream/playlist.m3u8
-
-# --- کەناڵێن تورکی ---
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/29-06-2019-576bb159-kanal-d-kurdtvs.png" group-title="Turkish",Kanal D HD
+#EXTINF:-1,Kurdistan 24
+https://k24live.akamaized.net/hls/live/653587/k24/playlist.m3u8
+#EXTINF:-1,Rudaw TV
+https://shls-rudaw-prod.secure.footprint.net/RudawLive/myStream/playlist.m3u8
+#EXTINF:-1,Waar TV
+https://live.waartv.net/live/waartv/playlist.m3u8
+#EXTINF:-1,TRT Kurdi
+https://tv-trtkurdi.live.trt.com.tr/master.m3u8
+#EXTINF:-1,Star TV
+https://dogus-live.daioncdn.net/startv/startv.m3u8
+#EXTINF:-1,Show TV
+https://ciner-live.daioncdn.net/showtv/showtv.m3u8
+#EXTINF:-1,Kanal D
 https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/11-03-2019-f5816467-star-tv-hd-live-kurdtvs.png" group-title="Turkish",Star TV HD
-https://dogus-live.daioncdn.net/startv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/10-11-2016-fada8011-trt-cocuk-kurdtvs.png" group-title="Turkish",TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-
-# --- کەناڵێن عەرەبی و جیهانی ---
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/28-03-2019-26b94a89-mbc-iraq-kurdtvs-live_.png" group-title="Arabic",MBC Iraq
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/manifest/video/720p1750kbps/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/18-05-2016-2d026f66-aljazeeraen.png" group-title="English",Al Jazeera English
-https://live-hls-web-aje.getaj.net/AJE/03.m3u8
-
-#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/29-05-2017-e292f206-dw-english-kurdtvs.net.png" group-title="English",DW News
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1,ATV
+https://turkuvaz-live.daioncdn.net/atv/playlist.m3u8
+#EXTINF:-1,TRT 1
+https://tv-trt1.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TV8
+https://tv8-live.daioncdn.net/tv8/tv8.m3u8
